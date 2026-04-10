@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Dev<span>Portfolio</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="hero reveal">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Sindhu</span></h1>
+            <h2>Creative Web Developer</h2>
+            <p>I build clean, responsive, and user-friendly web applications. Let's turn your ideas into reality.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="#" class="btn secondary" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section reveal">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-tag">HTML5</div>
+            <div class="skill-tag">CSS3 / SASS</div>
+            <div class="skill-tag">JavaScript (ES6+)</div>
+            <div class="skill-tag">React.js</div>
+            <div class="skill-tag">Node.js</div>
+            <div class="skill-tag">Git / GitHub</div>
+            <div class="skill-tag">Figma</div>
+            <div class="skill-tag">Responsive Design</div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section reveal">
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="project-grid">
+            
+            <div class="project-card">
+                <div class="project-img placeholder-1"></div>
+                <div class="project-info">
+                    <h3>E-Commerce App</h3>
+                    <p>A full-stack shopping platform with cart functionality and payment integration.</p>
+                    <div class="project-links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img placeholder-2"></div>
+                <div class="project-info">
+                    <h3>Weather Dashboard</h3>
+                    <p>Real-time weather tracking using RESTful APIs and dynamic DOM manipulation.</p>
+                    <div class="project-links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img placeholder-3"></div>
+                <div class="project-info">
+                    <h3>Task Manager</h3>
+                    <p>A productivity app built with React, featuring drag-and-drop lists and local storage.</p>
+                    <div class="project-links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section reveal">
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <p>I'm currently open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+        <form class="contact-form" action="#" method="POST">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn primary">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Alex Doe. Built from scratch.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
